@@ -24,7 +24,7 @@ The linear models, bolstered by robust scaling and target transformation, outper
 
 ## Repository Structure
 
-\`\`\`text
+
 ames-housing-prediction/
 ├── data/
 │   ├── raw/                        # Original Kaggle datasets
@@ -37,7 +37,7 @@ ames-housing-prediction/
 ├── .gitignore
 ├── README.md
 └── requirements.txt                # Project dependencies
-\`\`\`
+
 
 ## How to Run
 
